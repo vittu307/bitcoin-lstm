@@ -1,0 +1,100 @@
+{
+  "symbol": "BTC-USD",
+  "start_date": "2021-11-25",
+  "end_date": "2026-11-29",
+  "last_update": "2026-11-29T03:01:43.428514+00:00",
+  "observations": 1830,
+  "window_size": 30,
+  "raw_features": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "features": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "Return_1D",
+    "Return_7D",
+    "Return_30D",
+    "SMA_7_Ratio",
+    "SMA_21_Ratio",
+    "EMA_12_Ratio",
+    "EMA_26_Ratio",
+    "RSI_14",
+    "MACD",
+    "Volatility_14",
+    "High_Low_Range",
+    "Volume_Change"
+  ],
+  "target": "Next_Return",
+  "target_description": "retorno percentual do fechamento do dia seguinte; preço reconstruído pelo último fechamento",
+  "epochs_executed": 11,
+  "best_epoch": 3,
+  "split_sizes": {
+    "train": 1230,
+    "validation": 270,
+    "test": 270
+  },
+  "processed_data_summary": {
+    "window_size": 30,
+    "feature_count": 17,
+    "feature_names": [
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume",
+      "Return_1D",
+      "Return_7D",
+      "Return_30D",
+      "SMA_7_Ratio",
+      "SMA_21_Ratio",
+      "EMA_12_Ratio",
+      "EMA_26_Ratio",
+      "RSI_14",
+      "MACD",
+      "Volatility_14",
+      "High_Low_Range",
+      "Volume_Change"
+    ],
+    "raw_features": [
+      "Open",
+      "High",
+      "Low",
+      "Close",
+      "Volume"
+    ],
+    "target": "Next_Return",
+    "target_description": "retorno percentual do fechamento do dia seguinte",
+    "split_sizes": {
+      "train": 1230,
+      "validation": 270,
+      "test": 270
+    },
+    "saved_files": [
+      "train_sequences.npz",
+      "validation_sequences.npz",
+      "test_sequences.npz",
+      "train_dates.csv",
+      "validation_dates.csv",
+      "test_dates.csv",
+      "scalers.json"
+    ]
+  },
+  "data_integrity_file": "metrics/data_integrity.json",
+  "walk_forward_file": "metrics/walk_forward.json",
+  "next_day": {
+    "reference_date": "2026-11-29",
+    "last_close": 59302.6796875,
+    "estimated_return_pct": 0.001605002034921199,
+    "estimated_close": 59303.631496715745,
+    "estimated_change_pct": 0.001605002034921199,
+    "target": "retorno percentual do próximo dia",
+    "disclaimer": "Previsão do modelo, não garantia de comportamento do mercado nem recomendação de investimento."
+  }
+}

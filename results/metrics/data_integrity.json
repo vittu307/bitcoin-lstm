@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-11-29T03:01:12.153297+00:00",
+  "source": "Yahoo Finance via yfinance",
+  "symbol": "BTC-USD",
+  "requested_period": {
+    "start": "2021-11-25",
+    "end": "2026-11-29"
+  },
+  "available_period": {
+    "start": "2021-11-25",
+    "end": "2026-11-29"
+  },
+  "columns_expected": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "columns_received": [
+    "Adj Close",
+    "Close",
+    "High",
+    "Low",
+    "Open",
+    "Volume"
+  ],
+  "columns_verified": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "missing_columns": [],
+  "rows_downloaded": 1830,
+  "rows_final": 1830,
+  "duplicate_dates_detected": 0,
+  "duplicate_rows_removed": 0,
+  "invalid_dates": 0,
+  "missing_values_by_column": {
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0
+  },
+  "rows_with_missing_values_removed": 0,
+  "invalid_values_by_column": {
+    "Open": 0,
+    "High": 0,
+    "Low": 0,
+    "Close": 0,
+    "Volume": 0
+  },
+  "rows_with_invalid_values_removed": 0,
+  "validation_passed": true,
+  "checks": {
+    "chronologically_sorted": true,
+    "unique_dates_after_cleaning": true,
+    "required_columns_present": true,
+    "finite_numeric_values": true,
+    "non_negative_values": true
+  }
+}

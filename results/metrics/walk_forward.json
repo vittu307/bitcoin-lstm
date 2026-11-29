@@ -1,0 +1,41 @@
+{
+  "method": "expanding_window",
+  "folds": [
+    {
+      "fold": 1,
+      "train_observations": 960,
+      "test_observations": 353,
+      "origin_date": "2024-09-09",
+      "mae": 2515.1234859226606,
+      "rmse": 3134.6799155972762,
+      "directional_accuracy": 50.14164305949008,
+      "return_mae": 0.026102600801762493
+    },
+    {
+      "fold": 2,
+      "train_observations": 1176,
+      "test_observations": 353,
+      "origin_date": "2025-04-13",
+      "mae": 1595.3609288987836,
+      "rmse": 2184.3669179914546,
+      "directional_accuracy": 52.69121813031161,
+      "return_mae": 0.017036886772277368
+    },
+    {
+      "fold": 3,
+      "train_observations": 1392,
+      "test_observations": 353,
+      "origin_date": "2025-11-15",
+      "mae": 1222.212093900051,
+      "rmse": 1756.6043935330742,
+      "directional_accuracy": 50.991501416430594,
+      "return_mae": 0.016225382911437946
+    }
+  ],
+  "aggregate": {
+    "mae": 1777.565502907165,
+    "rmse": 2427.847881083446,
+    "directional_accuracy": 51.27478753541076,
+    "return_mae": 0.019788290161825935
+  }
+}

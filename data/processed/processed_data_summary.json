@@ -1,0 +1,46 @@
+{
+  "window_size": 30,
+  "feature_count": 17,
+  "feature_names": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume",
+    "Return_1D",
+    "Return_7D",
+    "Return_30D",
+    "SMA_7_Ratio",
+    "SMA_21_Ratio",
+    "EMA_12_Ratio",
+    "EMA_26_Ratio",
+    "RSI_14",
+    "MACD",
+    "Volatility_14",
+    "High_Low_Range",
+    "Volume_Change"
+  ],
+  "raw_features": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "target": "Next_Return",
+  "target_description": "retorno percentual do fechamento do dia seguinte",
+  "split_sizes": {
+    "train": 1230,
+    "validation": 270,
+    "test": 270
+  },
+  "saved_files": [
+    "train_sequences.npz",
+    "validation_sequences.npz",
+    "test_sequences.npz",
+    "train_dates.csv",
+    "validation_dates.csv",
+    "test_dates.csv",
+    "scalers.json"
+  ]
+}
